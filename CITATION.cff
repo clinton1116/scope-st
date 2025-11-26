@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "SCOPE-ST: Self-Supervised Spatial Transcriptomics Encoder"
+authors:
+  - family-names: Lin
+    given-names: Kun
+version: 0.1.0
+date-released: 2024-11-26
+abstract: >
+  SCOPE-ST is a self-supervised spatial transcriptomics encoder with an SDPA/FlashAttention
+  Transformer, InfoNCE + SwAV prototype objectives, and a sparse Graph Diffusion Loss that
+  accelerates convergence and improves clustering and spatial autocorrelation metrics without
+  histology images.

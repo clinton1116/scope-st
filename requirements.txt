@@ -1,0 +1,8 @@
+scanpy>=1.9
+anndata>=0.9
+pandas>=2.0
+numpy>=1.23
+scipy>=1.10
+torch-geometric>=2.4
+torch-scatter>=2.1
+tqdm>=4.65
